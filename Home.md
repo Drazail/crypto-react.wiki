@@ -1,5 +1,3 @@
-React library of Cryptography Standard.
-
 - interfaces
   - [WordArray](https://github.com/Drazail/crypto-react/wiki/WordArray)
   - [HmacHasherHelper](https://github.com/Drazail/crypto-react/wiki/HmacHasherHelper)
@@ -11,4 +9,4 @@ React library of Cryptography Standard.
   - [Encoders](https://github.com/Drazail/crypto-react/wiki/Encoders)
 - functions
   - [hash](https://github.com/Drazail/crypto-react/wiki/hash)
-  - [Hmac](https://githu
+  - [Hmac](https://github.com/Drazail/crypto-react/wiki/Hmac)
