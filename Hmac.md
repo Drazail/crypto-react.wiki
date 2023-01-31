@@ -1,3 +1,4 @@
+### Signature
 ```typescript
 function JSHmac(
   message: string | WordArray,
@@ -6,3 +7,31 @@ function JSHmac(
   encoder?: Encoder
 ): Promise<string>;
 ```
+
+### Supported Encoders
+  - Base64
+  - latin1
+  - hex
+  - utf8
+  - utf16
+> **_NOTE:_**  defaults to hex
+### Supported Algorithms:
+  - HmacMD5,
+  - HmacSHA1,
+  - HmacSHA224,
+  - HmacSHA256,
+  - HmacSHA384,
+  - HmacSHA512,
+  - HmacSHA3,
+  - HmacRIPEMD160,
+
+### Example
+
+```javascript
+import { hmac, HmacAlgorithms, Encoders } from 'crypto-react';
+const hmacMessage = hmac(
+  'Message',
+  'SecretKey',
+  HmacAlgorithms.HmacSHA256,
+  Encoders.hex,
+);
