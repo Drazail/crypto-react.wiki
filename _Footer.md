@@ -1,0 +1,2 @@
+ |interfaces  	|  namespaces	|  functions	|  hooks	| 
+|---	|---	|---	|---	|
