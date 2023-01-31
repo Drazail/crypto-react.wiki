@@ -1,2 +1,2 @@
- |interfaces  	|  namespaces	|  functions	|  hooks	| 
+ |[interfaces](https://github.com/Drazail/crypto-react/wiki/interfaces)|  [namespaces](https://github.com/Drazail/crypto-react/wiki/namespaces)|  [functions](https://github.com/Drazail/crypto-react/wiki/functions)|  [hooks](https://github.com/Drazail/crypto-react/wiki/hooks)| 
 |---	|---	|---	|---	|
