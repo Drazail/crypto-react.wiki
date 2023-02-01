@@ -1,10 +1,37 @@
 ### Example
+
 ```javaScript
 import {useHash, HashAlgorithms} from `crypto-react`;
-const [hashed, setConfig] = useHash({ message: 'testMessage', algorithm: HashAlgorithms.MD5 }))
-```
 
-> **_NOTE:_**  will update AFTER a call to one of the setters is resolved.
+export const demo = () => {
+const [hashed, setConfig] = useHash({ message: 'testMessage', algorithm: HashAlgorithms.MD5 }));
+
+const handleHMacStringChange = (event) => {
+    setConfig({ message : event.target.value });
+  };
+
+  .
+  .
+  .
+   return(
+        .
+        .
+        .
+        <TextField
+          label="message"
+          fullWidth
+          variant="outlined"
+          style={{ marginTop: 20 }}
+          onChange={handleHMacStringChange}
+        />
+        <p>{hmac}</p>
+        .
+        .
+        .
+        )
+}
+```
+> **_NOTE:_**  will update lazily AFTER a call to one of the setters is resolved.
 
 > **_NOTE:_**  all the setter functions of this hooks are async and will return a promise.
 
