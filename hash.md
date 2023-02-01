@@ -1,3 +1,12 @@
+### Example
+
+```javascript
+import { hash, HashAlgorithms, Encoders } from 'crypto-react';
+
+hash('Message', HashAlgorithms.SHA256, Encoders.hex)
+  .then((hashedMessage)=>{console.log(hashedMessage)});
+```
+
 ### Signature
 ```typescript
 function hash(
@@ -25,9 +34,4 @@ function hash(
   - SHA3,
   - RIPEMD160,
 
-### Example
 
-```javascript
-import { hash, HashAlgorithms, Encoders } from 'crypto-react';
-const hashedMessage = hash('Message', HashAlgorithms.SHA256, Encoders.hex);
-```
