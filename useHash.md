@@ -1,0 +1,26 @@
+### Example
+```javaScript
+import {useHash, HashAlgorithms} from `crypto-react`;
+const [hashed, setConfig] = useHash({ message: 'testMessage', algorithm: HashAlgorithms.MD5 }))
+```
+
+> **_NOTE:_**  will update AFTER a call to one of the setters is resolved.
+
+> **_NOTE:_**  all the setter functions of this hooks are async and will return a promise.
+
+### Signature
+```typescript
+function useHash(
+  config: useHashConfig
+): [hashed: string, setConfig: (config: useHashConfig) => Promise<void>];
+```
+
+### Config Object
+```typescript
+interface useHmacConfig {
+  message?: WordArray | string;
+  secret?: string;
+  algorithm?: HmacHasherHelper;
+  encoder?: Encoder;
+}
+```
