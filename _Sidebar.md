@@ -10,6 +10,8 @@
   - [Encoders](https://github.com/Drazail/crypto-react/wiki/Encoders)
 - interfaces
   - [WordArray](https://github.com/Drazail/crypto-react/wiki/WordArray)
+  - [useHashConfig](https://github.com/Drazail/crypto-react/wiki/useHashConfig)
+  - [useHmacConfig](https://github.com/Drazail/crypto-react/wiki/useHmacConfig)
   - [HmacHasherHelper](https://github.com/Drazail/crypto-react/wiki/HmacHasherHelper)
   - [HasherHelper](https://github.com/Drazail/crypto-react/wiki/HasherHelper)
   - [Encoder](https://github.com/Drazail/crypto-react/wiki/Encoder)
