@@ -1,1 +1,3 @@
-hooks
+- hooks
+  - [useHash](https://github.com/Drazail/crypto-react/wiki/useHash)
+  - [useHmac](https://github.com/Drazail/crypto-react/wiki/useHmac)
