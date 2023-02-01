@@ -19,9 +19,6 @@ const handleHashStringChange = (event) => {
         .
         <TextField
           label="message"
-          fullWidth
-          variant="outlined"
-          style={{ marginTop: 20 }}
           onChange={handleHashStringChange}
         />
         <p>{hashed}</p>
