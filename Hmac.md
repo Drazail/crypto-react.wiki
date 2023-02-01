@@ -1,3 +1,16 @@
+### Example
+
+```javascript
+import { hmac, HmacAlgorithms, Encoders } from 'crypto-react';
+
+hmac(
+  'Message',
+  'SecretKey',
+  HmacAlgorithms.HmacSHA256,
+  Encoders.hex,
+).then(hmacMessage => console.log(hmacMessage));
+
+```
 ### Signature
 ```typescript
 function JSHmac(
@@ -25,13 +38,3 @@ function JSHmac(
   - HmacSHA3,
   - HmacRIPEMD160,
 
-### Example
-
-```javascript
-import { hmac, HmacAlgorithms, Encoders } from 'crypto-react';
-const hmacMessage = hmac(
-  'Message',
-  'SecretKey',
-  HmacAlgorithms.HmacSHA256,
-  Encoders.hex,
-);
