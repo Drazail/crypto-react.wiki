@@ -17,9 +17,6 @@ const handleHMacStringChange = (event) => {
         .
         <TextField
           label="message"
-          fullWidth
-          variant="outlined"
-          style={{ marginTop: 20 }}
           onChange={handleHMacStringChange}
         />
         <p>{hmac}</p>
