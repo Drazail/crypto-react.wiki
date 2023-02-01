@@ -1,5 +1,5 @@
 ```typescript
-export interface useHashConfig {
+interface useHashConfig {
   message?: WordArray | string;
   algorithm?: HasherHelper;
   encoder?: Encoder;
