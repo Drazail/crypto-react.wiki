@@ -1,12 +1,34 @@
-### Example
 ```javaScript
 import {useHmac, HmacAlgorithms} from `crypto-react`;
+
+export const demo = () => {
 const [hmacMessage, setConfig] = useHmac({ message: 'message', secret: 'secretKey', algorithm: HmacAlgorithms.MD5 }))
+
+const handleHMacStringChange = (event) => {
+    setConfig({ message : event.target.value });
+  };
+
+  .
+  .
+  .
+   return(
+        .
+        .
+        .
+        <TextField
+          label="message"
+          fullWidth
+          variant="outlined"
+          style={{ marginTop: 20 }}
+          onChange={handleHMacStringChange}
+        />
+        <p>{hmac}</p>
+        .
+        .
+        .
+        )
+}
 ```
-
-> **_NOTE:_**  will update AFTER a call to one of the setters is resolved.
-
-> **_NOTE:_**  all the setter functions of this hooks are async and will return a promise.
 
 ### Signature
 ```typescript
