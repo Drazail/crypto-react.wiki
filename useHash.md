@@ -6,7 +6,7 @@ import {useHash, HashAlgorithms} from `crypto-react`;
 export const demo = () => {
 const [hashed, setConfig] = useHash({ message: 'testMessage', algorithm: HashAlgorithms.MD5 }));
 
-const handleHMacStringChange = (event) => {
+const handleHashStringChange = (event) => {
     setConfig({ message : event.target.value });
   };
 
@@ -22,9 +22,9 @@ const handleHMacStringChange = (event) => {
           fullWidth
           variant="outlined"
           style={{ marginTop: 20 }}
-          onChange={handleHMacStringChange}
+          onChange={handleHashStringChange}
         />
-        <p>{hmac}</p>
+        <p>{hashed}</p>
         .
         .
         .
