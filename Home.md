@@ -1,6 +1,9 @@
 - functions
   - [hash](https://github.com/Drazail/crypto-react/wiki/hash)
   - [Hmac](https://github.com/Drazail/crypto-react/wiki/Hmac)
+- hooks
+  - [useHash](https://github.com/Drazail/crypto-react/wiki/useHash)
+  - [useHmac](https://github.com/Drazail/crypto-react/wiki/useHmac)
 - namespaces
   - [HashAlgorithms](https://github.com/Drazail/crypto-react/wiki/HashAlgorithms)
   - [HmacAlgorithms](https://github.com/Drazail/crypto-react/wiki/HmacAlgorithms)
